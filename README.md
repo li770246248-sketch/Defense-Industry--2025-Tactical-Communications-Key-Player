@@ -14,7 +14,7 @@ This repository brings together open-source observations, public disclosures, an
 ## https://www.airbus.com
 Airbus positions tactical communications as a connective layer across air, land, and unmanned platforms, rather than a standalone radio business. In 2025, its focus increasingly shifts toward system-level integration, combining secure VHF/UHF communications with satellite and manned–unmanned teaming concepts. Key developments include the Agnet Direct platform for multi-modal connectivity and AI integration in defense systems.
 
- https://www.airbus.com/en/newsroom/press-releases/2025-02-airbus-reports-full-year-fy-2024-results
+- https://www.airbus.com/en/newsroom/press-releases/2025-02-airbus-reports-full-year-fy-2024-results
 - https://www.airbus.com/en/newsroom/press-releases/2025-06-vodafone-and-airbus-join-forces-for-critical-communications-across-europe
 - https://www.airforce-technology.com/news/airbus-defence-and-space-sees-17-revenue-surge-in-h1-2025/
 - https://www.airbus.com/en/newsroom/press-releases/2025-10-airbus-streamlines-its-tactical-uncrewed-aerial-system-offering
@@ -38,7 +38,7 @@ Aselsan continues to expand its footprint in HF and VHF tactical radio systems, 
 ## https://www.elbitsystems.com
 Elbit Systems treats tactical communications as part of a broader digital battlefield architecture. In 2025, its radios increasingly emphasize data-centric operation, secure networking, and integration with sensors and fire systems, reflecting operational experience from recent conflicts. Key innovations include the E-LynX SDR series and PAWS-2 missile warning systems.
 
- - https://breakingdefense.com/2025/12/israels-elbit-expects-greek-puls-artillery-deal/
+- https://breakingdefense.com/2025/12/israels-elbit-expects-greek-puls-artillery-deal/
 - https://elbitsystems.com/pr-new/elbit-systems-reports-third-quarter-2025-results/
 - https://elbitsystems.com/pr-new/elbit-systems-awarded-1-635-billion-contract-to-deliver-a-range-of-defense-solutions-to-a-european-country/
 - https://www.govconexec.com/2025/08/elbit-systems-receives-260m-israeli-contracts-for-advanced-airborne-munitions/
@@ -55,6 +55,7 @@ L3Harris remains one of the reference points in tactical radio and military comm
 - https://www.army-technology.com/news/us-army-l3harris-data-services/
 - https://www.l3harris.com/newsroom/press-release/2025/09/l3harris-receives-multi-year-javelin-solid-rocket-motor-contract
 - https://www.l3harris.com/newsroom/press-release/2025/05/l3harris-contract-next-generation-security-processor
+
 
 ## Leonardo (Leonardo.html)
 ## https://www.leonardo.com
@@ -109,4 +110,5 @@ Icom maintains a niche role in military radio communications, leveraging compact
 - https://www.icomamerica.com/en/news/press-releases/2025/P25-F7000-Launch/
 - https://www.icomjapan.com/news/7510/
 - https://www.icomjapan.com/news/7633/
+
 - https://www.icomjapan.com/lp/ir/2025-q2-report/
