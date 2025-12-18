@@ -10,7 +10,7 @@ Over the past year, rising geopolitical tensions, force modernization programs, 
 This repository brings together open-source observations, public disclosures, and market signals to help practitioners better understand where tactical communications are heading in 2025.
 
 
-## [Airbus] (Airbus.html)
+## [Airbus](Airbus.html)
 ## https://www.airbus.com
 Airbus positions tactical communications as a connective layer across air, land, and unmanned platforms, rather than a standalone radio business. In 2025, its focus increasingly shifts toward system-level integration, combining secure VHF/UHF communications with satellite and manned–unmanned teaming concepts. Key developments include the Agnet Direct platform for multi-modal connectivity and AI integration in defense systems.
 
@@ -23,7 +23,7 @@ Airbus positions tactical communications as a connective layer across air, land,
 - https://asiapacificdefencereporter.com/airbus-wins-follow-on-order-for-combat-helicopters/
 
 
-## [Aselsan] (Aselsan.html)
+## [Aselsan](Aselsan.html)
 #### https://www.aselsan.com
 Aselsan continues to expand its footprint in HF and VHF tactical radio systems, supported by strong domestic programs and export momentum. In 2025, the company moves further from single-product delivery toward integrated, sovereign communication solutions, particularly for regions seeking alternatives to Western suppliers. Notable advancements include the TURAN mobile tactical cloud system and ANTIDOT electronic warfare pods for drones.
 
@@ -34,7 +34,7 @@ Aselsan continues to expand its footprint in HF and VHF tactical radio systems, 
 - https://www.defensearabia.com/2025/07/aselsan-debuts-advanced-tactical-solutions-at-idef-2025/
 
 
-## [Elbit Systems] (Elbit_Systems.html)
+## [Elbit Systems](Elbit_Systems.html)
 #### https://www.elbitsystems.com
 Elbit Systems treats tactical communications as part of a broader digital battlefield architecture. In 2025, its radios increasingly emphasize data-centric operation, secure networking, and integration with sensors and fire systems, reflecting operational experience from recent conflicts. Key innovations include the E-LynX SDR series and PAWS-2 missile warning systems.
 
@@ -46,7 +46,7 @@ Elbit Systems treats tactical communications as part of a broader digital battle
 - https://www.gov.il/en/pages/israel-mod-awards-55m-contract-to-elbit-systems-for-advanced-helicopter-protection-systems
 
 
-## [L3Harris] (L3Harris.html)
+## [L3Harris](L3Harris.html)
 #### https://www.l3harris.com
 L3Harris remains one of the reference points in tactical radio and military communication systems globally. Its 2025 strategy focuses on scalable, multi-channel radios and assured communications for highly contested environments, with strong emphasis on interoperability and cybersecurity.
 
@@ -57,7 +57,7 @@ L3Harris remains one of the reference points in tactical radio and military comm
 - https://www.l3harris.com/newsroom/press-release/2025/05/l3harris-contract-next-generation-security-processor
 
 
-## [Leonardo] (Leonardo.html)
+## [Leonardo](Leonardo.html)
 #### https://www.leonardo.com
 Leonardo offers a wide range of HF and VHF tactical radios for land and naval forces. In 2025, the company advances modular designs aligned with European defense modernization efforts, integrating SDR technologies and space-based communications for enhanced battlefield connectivity.
 
@@ -75,7 +75,7 @@ Motorola Solutions leverages its legacy in professional mobile radio for mission
 - https://www.motorolasolutions.com/newsroom/press-releases/motorola-enhances-reliability-of-enea-operators-power-grid.html
 - https://callmc.com/motorola-solutions-svx-and-assist/
 
-## [Thales] (Thales.html)
+## [Thales](Thales.html)
 ## https://www.thalesgroup.com
 Thales maintains a comprehensive portfolio covering HF, VHF, and tactical broadband radios. In 2025, the company emphasizes software-defined radios and integrated command-and-control ecosystems, with a focus on anti-jamming technologies and AI-enhanced situational awareness.
 
@@ -95,14 +95,14 @@ DICOM specializes in rugged tactical radio systems for NATO-aligned forces, emph
 - https://www.dicom.cz/en/news/essor-waveform-integration-success
 
 
-## [Hycomms] (Hycomms.html)
+## [Hycomms](Hycomms.html)
 #### https://www.hycomms.com
 Hycomms provides cost-effective tactical communication solutions, focusing on HF/VHF SDR and MANET technologies for tactical and critical communication markets. In 2025, it emphasizes multi-modal connectivity, targeting public safety and defense applications in Africa, Southeast Asia, and Latin America.
 
 - https://hycomms.com
 
 
-## Icom (Icom.html)
+## Icom](Icom.html)
 ## https://www.icomjapan.com
 Icom maintains a niche role in military radio communications, leveraging compact designs and high manufacturing quality. In 2025, it continues to adapt traditional tactical radio concepts toward hybrid satellite and terrestrial communication use cases, including P25 Phase 2 and satellite PTT integrations.
 
@@ -112,4 +112,5 @@ Icom maintains a niche role in military radio communications, leveraging compact
 - https://www.icomjapan.com/news/7633/
 
 - https://www.icomjapan.com/lp/ir/2025-q2-report/
+
 
