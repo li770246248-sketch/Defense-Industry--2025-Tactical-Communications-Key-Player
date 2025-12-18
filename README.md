@@ -85,7 +85,7 @@ Thales maintains a comprehensive portfolio covering HF, VHF, and tactical broadb
 - https://www.thalesgroup.com/en/worldwide/defence/press-release/dsei-2025-thales-wins-malaysia-its-first-export-contract-its-land
 - https://www.thalesgroup.com/en/worldwide/defence/press-release/thales-launches-best-class-simultaneous-civil-and-military-secondary
 
-## [DICOM] (dicom.html)
+## [DICOM](dicom.html)
 #### https://www.dicom.cz
 DICOM specializes in rugged tactical radio systems for NATO-aligned forces, emphasizing customization and interoperability. In 2025, it focuses on software-defined radios with enhanced anti-jamming capabilities and integration with European ESSOR waveforms, targeting modernization programs in Central and Eastern Europe.
 
@@ -109,6 +109,7 @@ Icom maintains a niche role in military radio communications, leveraging compact
 - https://www.icomjapan.com/news/
 - https://www.icomamerica.com/en/news/press-releases/2025/P25-F7000-Launch/
 - https://www.icomjapan.com/lp/ir/2025-q2-report/
+
 
 
 
